@@ -273,11 +273,5 @@ The usage documentation will include:
 
 - **Project:** A Zero-Trust Policy Proxy and Anomaly Detection Gateway for MCP
 - **Author:** Arda Sezen
-- **Institution:** Çankaya University — Computer Engineering Department
 - **Course:** CENG 407–408 Capstone Project
 
-## 📄 License
-
-This project is developed as part of a university graduation capstone project.
-
-A software license has not yet been specified. Usage and distribution terms will be documented in a `LICENSE` file once selected.
