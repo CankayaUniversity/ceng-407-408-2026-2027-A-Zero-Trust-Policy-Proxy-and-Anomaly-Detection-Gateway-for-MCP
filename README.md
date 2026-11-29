@@ -1,8 +1,8 @@
-# MCP Security Gateway 🛡️
+# MCP Security Gateway 
 
 > A Zero-Trust Policy Proxy and Anomaly Detection Gateway for the Model Context Protocol (MCP)
 
-## 📖 Project Overview
+##  Project Overview
 
 Connecting LLM-based agents to external MCP servers introduces security risks such as **tool poisoning**, **indirect prompt injection**, **unauthorized tool invocation**, and **sensitive data exfiltration**.
 
@@ -10,7 +10,7 @@ Connecting LLM-based agents to external MCP servers introduces security risks su
 
 The project also investigates AI-assisted semantic validation to assess whether generated tool calls align with the user's intended task while keeping latency overhead measurable.
 
-## 🚧 Project Status & Scope
+## Project Status & Scope
 
 This repository is being developed as a Computer Engineering graduation project.
 
@@ -33,14 +33,14 @@ The capabilities below describe the project's intended scope. Implementation pro
 - Comparative experiments and ablation studies.
 - Integration testing with compatible MCP client hosts.
 
-## 🎯 Project Justification & UN SDGs
+##  Project Justification & UN SDGs
 
 The project supports the following United Nations Sustainable Development Goals:
 
 - **Goal 9 — Industry, Innovation and Infrastructure:** Improving the security of infrastructure used by emerging AI agent systems.
 - **Goal 16 — Peace, Justice and Strong Institutions:** Supporting accountable tool use through access controls, data protection, and auditable security decisions.
 
-## 💡 Security Approach
+##  Security Approach
 
 The gateway evaluates security at multiple stages of the MCP interaction lifecycle:
 
@@ -51,7 +51,7 @@ The gateway evaluates security at multiple stages of the MCP interaction lifecyc
 
 The research component investigates whether semantic intent validation provides measurable benefits over a deterministic policy and heuristic baseline.
 
-## 🏗️ Architecture
+##  Architecture
 
 The system uses a bidirectional proxy architecture. Client requests and upstream responses pass through the relevant inspection stages before they are forwarded.
 
@@ -144,7 +144,7 @@ Audit records should minimize sensitive content and avoid storing raw secrets un
 
 Tamper-evident logging is a planned enhancement. An ordinary log file does not, by itself, provide immutability or non-repudiation.
 
-## 🔐 Trust Boundaries & Assumptions
+##  Trust Boundaries & Assumptions
 
 - Upstream MCP servers, tool descriptions, and tool results are treated as untrusted inputs.
 - Access decisions depend on configured policies and trusted identity or role information.
@@ -154,7 +154,7 @@ Tamper-evident logging is a planned enhancement. An ordinary log file does not, 
 - Detection rules and semantic models may produce false positives and false negatives.
 - The gateway does not replace upstream authentication, operating-system permissions, or server isolation.
 
-## ⚠️ Technical Challenges
+##  Technical Challenges
 
 ### Separating Instructions from Untrusted Content
 
@@ -176,7 +176,7 @@ Additional inspection introduces processing overhead. Deterministic checks and o
 
 Legitimate tool descriptions and results may resemble malicious patterns. Evaluation must measure both attack detection and disruption of benign tasks.
 
-## 🧪 Testbed & Evaluation Strategy
+##  Testbed & Evaluation Strategy
 
 ### Reproducible Testbed
 
@@ -238,7 +238,7 @@ Integration testing will examine:
 - Clarity of denial reasons and audit records.
 - Support for human review of security decisions.
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 The proposed stack includes:
 
@@ -255,7 +255,7 @@ The proposed stack includes:
 
 Exact dependencies, model choices, and supported versions will be documented as implementation decisions are finalized.
 
-## 🚀 Setup & Usage
+##  Setup & Usage
 
 Installation and execution instructions will be added once the initial runnable MVP is available.
 
@@ -269,7 +269,7 @@ The usage documentation will include:
 - Test and benchmark commands.
 - Audit log configuration and interpretation.
 
-## 👥 Project Context
+##  Project Context
 
 - **Project:** A Zero-Trust Policy Proxy and Anomaly Detection Gateway for MCP
 - **Author:** Arda Sezen
